@@ -26,6 +26,9 @@ dist-ssr
 # Claude Code local config (permission grants, settings)
 .claude/
 
+# Dev-time image / favicon / OG tooling (kept local only)
+scripts/
+
 # Scratch / temp folders left over from build steps
 .tmp-images/
 *.tmp
